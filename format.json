@@ -1,0 +1,75 @@
+{
+	'parameters':
+	{
+		'cadence-avg' : (float)
+		'cadence-max' : (float)
+		'cadence-min' :	(float)	
+		'distance' : (float)
+		'elevation-gain' : (int)
+		'elevation-loss' : (int)
+		'elevation-max': (int)
+		'elevation-min' : (int)
+		'hr-avg' : (int)
+		'hr-max' : (int)
+		'hr-min' : (int)
+		'power-avg' : (float)
+		'power-max' : (float)			
+		'speed-avg' : (float)
+		'speed-avg-moving' : (float)
+		'speed-max' : (float)
+		'temperature-avg' : (int)
+		'temperature-max' : (int)
+		'temperature-min' : (int)
+		'time-moving' : hh:mm:ss
+		'time-start' : 2015-01-31 09:30
+		'time-total' : hh:mm:ss
+		'tss' : (int)
+	},
+	'fields': {
+		'speed',
+		'elevation',
+		'hr',
+		'temperature',
+		'cadence',
+		'power'
+	},
+	'laps':
+	{
+		[
+			'parameters':
+			{
+				'cadence-avg' : (float)
+				'cadence-max' : (float)
+				'cadence-min' :	(float)	
+				'distance' : (float)
+				'elevation-gain' : (int)		
+				... (wszystkie z globalnych parameters)
+			},
+			'trackpoints':
+			[
+				[1,49.6319546,20.7124074,0,0,273,123,15,12.1,20.0],
+				[7,49.6319509,20.7123225,0,4.9,273,123,15,12.3,20.1],
+				[10,49.6319398,20.712224,7,8.7,273,120,15,12.5,20.2],
+				...
+			]		
+		],
+		[
+			'parameters':
+			{
+				'cadence-avg' : (float)
+				'cadence-max' : (float)
+				'cadence-min' :	(float)	
+				'distance' : (float)
+				'elevation-gain' : (int)		
+				... (wszystkie z globalnych parameters)
+			},		
+			'trackpoints':
+			[
+				[21,49.6319546,20.7124074,25,10.1,273,123,15,12.6,20.7],
+				[27,49.6319509,20.7123225,29,14.9,273,123,15,12.7,20.7],
+				[30,49.6319398,20.712224,37,18.7,273,120,16,12.8,20.6],
+				...		
+			]			
+		]
+	}
+}

@@ -9,6 +9,8 @@ src_managed/
 project/boot/
 .history
 .cache
+project/project
+project/target/
 
 ### Scala template
 *.class
@@ -29,4 +31,3 @@ project/plugins/project/
 
 # Activator Specific
 /activator**
-
