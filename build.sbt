@@ -3,9 +3,9 @@ import NativePackagerHelper._
 name := """bic-fit-parser"""
 organization := "cc.ptaszynski"
 
-version := "1.0"
+version := "1.1"
 
-scalaVersion := "2.11.5"
+scalaVersion := "2.11.7"
 
 scalacOptions := Seq("-unchecked", "-deprecation", "-encoding", "utf8")
 
@@ -13,10 +13,10 @@ unmanagedBase := baseDirectory.value / "lib"
 
 libraryDependencies ++= {
   val akkaV       = "2.3.11"
-  val akkaStreamV = "1.0-RC3"
-  val scalaTestV  = "2.2.4"
-  val json4sNative = "org.json4s" %% "json4s-native" % "3.2.11"
-  val json4sJackson = "org.json4s" %% "json4s-jackson" % "3.2.11"
+  val akkaStreamV = "1.0-RC4"
+  val scalaTestV  = "2.2.5"
+  val json4sNative = "org.json4s" %% "json4s-native" % "3.+"
+  val json4sJackson = "org.json4s" %% "json4s-jackson" % "3.+"
 
   Seq(
     "com.typesafe.akka" %% "akka-actor" % akkaV,
@@ -31,7 +31,16 @@ libraryDependencies ++= {
     json4sJackson)
 }
 
+enablePlugins(DockerPlugin)
 enablePlugins(JavaServerAppPackaging)
+
+maintainer in Docker := "Pawel Ptaszynski <pawel@ptaszynski.cc>"
+
+dockerBaseImage := "java"
+
+dockerExposedPorts := Seq(9000) // Ports to expose from container for Docker container linking
+
+dockerExposedVolumes := Seq("/opt/docker/logs") // Data volumes to make available in image
 
 mainClass in Compile := Some("com.bodyicoach.fit.ApplicationMain")
 
